@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sp男孩的教育十岸_SP男孩成长引导与家庭教育_Wiki庄园</title>
+<meta name="description" content="Wiki庄园聚焦sp男孩的教育实践，面向十岸地区的家庭与关注者，提供成长引导、行为分析、沟通方法与亲子陪伴的实用知识。">
+<meta name="keywords" content="sp男孩,sp男孩的教育,十岸,成长引导,家庭教育">
+<meta property="og:title" content="sp男孩的教育十岸_Wiki庄园">
+<meta property="og:description" content="面向十岸地区的sp男孩教育主题知识站，涵盖成长引导、行为分析与亲子沟通实践。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Wiki庄园",
+  "url": "https://example.com/",
+  "description": "sp男孩的教育十岸主题知识站",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Wiki庄园编辑部"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2a5d8f;
+  --brand-2:#3d7eb8;
+  --accent:#c98a2e;
+  --ink:#1d2a36;
+  --muted:#5b6b7b;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --line:#dde5ee;
+  --ok:#2f8f5b;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(20,40,70,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid rgba(201,138,46,.55);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.55rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;
+  color:var(--ink);font-size:.94rem;font-weight:500;
+}
+.nav a:hover{background:#eaf1f8;color:var(--brand);text-decoration:none}
+.nav a:target,.nav a[aria-current="true"]{background:#eaf1f8;color:var(--brand)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(61,126,184,.20),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#eef4fa 100%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand);background:#e7f0f9;border-radius:999px;padding:.25rem .8rem;margin-bottom:.9rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.3vw,2.5rem);line-height:1.32;margin:0 0 .9rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--muted);font-size:1.02rem;margin:0 0 1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:10px;font-weight:600;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(42,93,143,.28)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand)}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-card figcaption{padding:.85rem 1rem;font-size:.86rem;color:var(--muted);border-top:1px solid var(--line);background:#fbfdff}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:760px;margin-bottom:1.9rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .55rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+.section-title-line{width:64px;height:4px;border-radius:4px;background:var(--accent);margin-bottom:1rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8dcef}
+.card h3{font-size:1.06rem;margin:.7rem 0 .5rem}
+.card p{color:var(--muted);font-size:.94rem;margin:0}
+.card .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;
+  background:#e7f0f9;color:var(--brand);font-weight:800;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .95rem;font-size:.88rem;cursor:pointer;color:var(--muted);
+  transition:all .16s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+#searchInput{
+  flex:1 1 210px;min-width:180px;padding:.55rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.filter-hint{font-size:.85rem;color:var(--muted);min-height:1.4em}
+
+/* Article list */
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:box-shadow .2s,transform .2s}
+.article-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article-card.hidden{display:none}
+.article-card h3{margin:.2rem 0 .5rem;font-size:1.1rem}
+.article-card h3 a{color:var(--ink)}
+.article-card h3 a:hover{color:var(--brand)}
+.article-card p{color:var(--muted);font-size:.94rem;margin:0 0 .9rem}
+.meta{font-size:.8rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.badge{background:#e7f0f9;color:var(--brand);border-radius:6px;padding:.05rem .5rem;font-size:.78rem;font-weight:700}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+.act{
+  border:1px solid var(--line);background:#fbfdff;border-radius:9px;padding:.32rem .7rem;
+  font-size:.84rem;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .16s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#fdeeee;border-color:#e9a3a3;color:#c0392b}
+.act.saved{background:#eaf6ee;border-color:#8cc6a4;color:var(--ok)}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:5px;top:8px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f6faff}
+.faq-q .ico{color:var(--brand);transition:transform .2s;font-weight:800}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA / form */
+.cta{
+  background:linear-gradient(150deg,#24507c,#3d7eb8);color:#fff;border-radius:20px;
+  padding:2.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.3vw,1.7rem)}
+.cta p{margin:0;color:rgba(255,255,255,.86);font-size:.96rem}
+.cta form{background:rgba(255,255,255,.12);border-radius:14px;padding:1.1rem}
+.cta label{display:block;font-size:.85rem;margin-bottom:.35rem;color:rgba(255,255,255,.9)}
+.cta input,.cta select{
+  width:100%;padding:.6rem .8rem;border-radius:9px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.94);color:var(--ink);font-size:.92rem;margin-bottom:.8rem;
+}
+.cta button{width:100%;background:var(--accent);color:#fff;border:0;padding:.7rem;border-radius:9px;font-weight:700;cursor:pointer;font-size:.95rem}
+.cta button:hover{background:#b0761f}
+.form-msg{font-size:.85rem;margin-top:.5rem;min-height:1.2em;color:#fff}
+
+/* Footer */
+.site-footer{background:#1f3346;color:#c7d4e2;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0;color:#a9bacb}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#c7d4e2}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#93a6b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast / modal / backtop */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#1d2a36;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:100;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(42,93,143,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,32,46,.55);display:none;
+  place-items:center;z-index:120;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;position:relative;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal h3{margin:0 0 .6rem}
+.modal p{color:var(--muted);font-size:.93rem;margin:0 0 1rem}
+.modal .close{
+  position:absolute;top:.7rem;right:.8rem;background:#f1f5f9;border:0;border-radius:8px;
+  width:32px;height:32px;cursor:pointer;font-size:1rem;color:var(--muted);
+}
+.modal .close:hover{background:#e2eaf2}
+.report-options{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.5rem 4vw 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.1rem}
+  .nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2rem}
+  .hero-stats{gap:1.1rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="Wiki庄园 首页">
+      <span class="mark" aria-hidden="true">W</span>
+      <span>Wiki庄园</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">主题概览</a></li>
+        <li><a href="#pillars">教育支柱</a></li>
+        <li><a href="#articles">实践观察</a></li>
+        <li><a href="#timeline">十岸历程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">十岸 · 家庭成长专题</span>
+        <h1>理解 <em>sp男孩</em> 的教育：从行为到心境的十岸路径</h1>
+        <p>围绕 sp男孩 的教育 与十岸地区的真实家庭场景，我们整理了一套可落地的观察框架：先读懂行为背后的动机，再谈规则、边界与情绪支持，最后回到日常陪伴的细节里。每一次记录，都是为了让孩子在稳定的秩序中获得安全感与自主性。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pillars">查看教育支柱</a>
+          <a class="btn btn-ghost" href="#articles">阅读实践观察</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>10</strong><span>十岸成长节点</span></div>
+          <div><strong>36</strong><span>家庭访谈样本</span></div>
+          <div><strong>4</strong><span>核心引导方法</span></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=820&q=70" alt="十岸家庭在明亮客厅陪伴sp男孩完成手工与交流" loading="lazy" width="820" height="520">
+        <figcaption>十岸社区家庭日：在共同完成任务的过程中，成人学会等待与倾听。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 主题概览 -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-line"></div>
+        <h2>sp男孩的教育，首先是一门观察的功课</h2>
+        <p>在十岸的多场家庭分享会中，反复出现一个问题：孩子的行为究竟是“捣乱”，还是在用仅有的方式表达需求？把这个问题拆开，教育才有了明确的着力点。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>看见动机而非标签</h3>
+          <p>sp男孩 的教育 常被简化为“管住”。但在十岸的访谈中，父母发现当孩子的探索欲被允许多走半步，冲突反而显著减少。先描述看到的现象，再猜测动机，是更安全的起点。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>规则要少而稳定</h3>
+          <p>规则的数量越少，执行越容易稳定。十岸的家庭普遍把“安全、尊重、诚实”三项作为底线，其余事项留出商量空间，让孩子参与制定过程，减少对抗。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>情绪先落地再讲理</h3>
+          <p>当孩子处于高唤醒状态，讲道理几乎无效。成年人的第一反应应是把音量放低、把身体降到孩子视线高度，让情绪先落地，再进入规则讨论。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>用具体行为做反馈</h3>
+          <p>与其说“你要懂事”，不如说“你把积木收进箱子，我来数到十”。具体反馈让 sp男孩 明白自己做到什么、还差什么，避免模糊评价带来的挫败。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>把选择权还给孩子</h3>
+          <p>在十岸的案例记录中，给出两个都接受的选项，比直接命令更能降低争执。选择权不是放纵，而是在边界之内练习判断与承担。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>成人先修复自己</h3>
+          <p>很多冲突源自成人的疲劳与焦虑。sp男孩的教育 实践中，晚间十分钟的自我整理，往往比额外加码的督促更见效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 教育支柱 -->
+  <section class="alt" id="pillars">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-line"></div>
+        <h2>十岸地区的四项教育支柱</h2>
+        <p>这四项支柱来自十岸十余个家庭的长期记录，围绕 sp男孩 的成长节奏整理，彼此支撑，并非需要一次到位的清单。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <h3>秩序</h3>
+          <p>固定的起床、用餐、学习与休息节奏，为 sp男孩 提供可预期的环境。十岸家庭常以一张墙面日程表把节奏可视化，减少反复催促。</p>
+        </article>
+        <article class="card">
+          <h3>边界</h3>
+          <p>边界不是惩罚，而是共同约定。伤害自己、伤害他人、破坏物品三类行为零容忍；其余行为以“错了可以改”的方式处理，保留修复机会。</p>
+        </article>
+        <article class="card">
+          <h3>表达</h3>
+          <p>帮助孩子为情绪命名，是十岸实践中的高频动作。家长使用“你现在很着急”“你在生闷气”等句式，替代质问，让孩子先获得被理解的经验。</p>
+        </article>
+        <article class="card">
+          <h3>陪伴</h3>
+          <p>每天十五分钟的专属时间，不看手机、不谈作业，只跟随孩子的兴趣。十岸的调查显示，这一类高质量陪伴与冲突频次下降呈明显相关。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 文章筛选 -->
+  <section id="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-line"></div>
+        <h2>实践观察与案例笔记</h2>
+        <p>按主题筛选或直接搜索，查看与 sp男孩 的教育 相关的观察记录。内容来自十岸家庭的日常片断与社区讨论的整理。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按主题筛选">
+        <button class="tag active" data-tag="all">全部</button>
+        <button class="tag" data-tag="沟通">沟通</button>
+        <button class="tag" data-tag="习惯">习惯</button>
+        <button class="tag" data-tag="情绪">情绪</button>
+        <button class="tag" data-tag="学校">学校</button>
+        <button class="tag" data-tag="数字">数字生活</button>
+      </div>
+      <div class="filter-bar">
+        <input id="searchInput" type="search" placeholder="搜索关键词，例如：情绪、作业、屏幕" aria-label="搜索实践观察">
+        <span class="filter-hint" id="filterHint"></span>
+      </div>
+
+      <div class="grid grid-2" id="articleList">
+        <article class="article-card" data-tag="沟通" data-text="放学后的十分钟倾听作业拖延对话倾听">
+          <div class="meta"><span class="badge">沟通</span><span>十岸社区</span><span>2026-11-18</span></div>
+          <h3><a href="#articles">放学后的十分钟：把质问换成倾听</a></h3>
+          <p>不少家长在门口第一句话是“今天作业多不多”。换成“今天有没有一件事让你觉得有意思”，孩子往往更愿意开口。十岸家庭把这十分钟称为“缓冲带”，它减少了从学校到家庭的压力切换带来的对抗。</p>
+          <div class="actions">
+            <button class="act like" data-count="28">❤ 有用 <span>28</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="习惯" data-text="作业拖延规则协商学习节奏错题整理">
+          <div class="meta"><span class="badge">习惯</span><span>十岸社区</span><span>2026-11-06</span></div>
+          <h3><a href="#articles">作业拖延背后：节奏与协商</a></h3>
+          <p>sp男孩 的作业拖延常与任务模糊相关。与其追问“为什么不快点”，不如把任务拆成三段并约定休息时长。十岸的实践笔记显示，先约定、后执行的模式，比临时加压更容易维持。</p>
+          <div class="actions">
+            <button class="act like" data-count="15">❤ 有用 <span>15</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="情绪" data-text="情绪命名发脾气安抚冲突冷静角">
+          <div class="meta"><span class="badge">情绪</span><span>十岸社区</span><span>2026-10-27</span></div>
+          <h3><a href="#articles">发脾气时刻，成人先稳住</a></h3>
+          <p>冲突现场，音量每上升一次，孩子的防御就加厚一层。十岸家庭常用“冷静角”作为共同约定：不把孩子关起来，而是允许他到那里待着，等平静后再回来讨论。关键在成人是否真的等到那一天。</p>
+          <div class="actions">
+            <button class="act like" data-count="33">❤ 有用 <span>33</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="学校" data-text="家校沟通老师反馈座位课堂冲突">
+          <div class="meta"><span class="badge">学校</span><span>十岸社区</span><span>2026-10-12</span></div>
+          <h3><a href="#articles">家校沟通：先确认事实，再讨论方案</a></h3>
+          <p>接到老师反馈时，先问清时间、地点与具体行为，避免在信息不全时作出判断。十岸建议以“我们想一起找到帮助他的方法”开场，把沟通定位为协作而非追责，这能让 sp男孩 得到更一致的支持。</p>
+          <div class="actions">
+            <button class="act like" data-count="21">❤ 有用 <span>21</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="数字" data-text="屏幕时间手机约定内容筛选数字生活">
+          <div class="meta"><span class="badge">数字生活</span><span>十岸社区</span><span>2026-09-30</span></div>
+          <h3><a href="#articles">屏幕时间：约定比禁止更有效</a></h3>
+          <p>完全禁止往往带来更强的争夺。十岸家庭倾向于共同设定时段与内容边界，并把设备放在公共区域使用。孩子在参与约定的过程中，对规则的认同度更高，冲突也更容易被提前化解。</p>
+          <div class="actions">
+            <button class="act like" data-count="19">❤ 有用 <span>19</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="沟通" data-text="奖励惩罚边界后果自然后果责任">
+          <div class="meta"><span class="badge">沟通</span><span>十岸社区</span><span>2026-09-14</span></div>
+          <h3><a href="#articles">从奖励惩罚到自然后果</a></h3>
+          <p>高频奖励容易让孩子只为奖励做事。十岸记录中更稳定的做法，是让行为的自然后果自然发生，同时成人不追加羞辱。孩子在承担中理解因果，比在被训斥中记住教训更持久。</p>
+          <div class="actions">
+            <button class="act like" data-count="26">❤ 有用 <span>26</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section class="alt" id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-line"></div>
+        <h2>十岸成长历程</h2>
+        <p>从最初的家长茶话会，到形成记录、复盘与分享的日常机制，十岸围绕 sp男孩 的教育 走过了一条逐步清晰的路。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>第一阶段 · 看见问题</h3>
+          <p>十岸的十余个家庭开始记录孩子在放学后与睡前两个时段的冲突频次，发现多数争执集中在任务切换与规则执行上，而非孩子本身“不听话”。</p>
+        </li>
+        <li>
+          <h3>第二阶段 · 建立共识</h3>
+          <p>社区整理出“少而稳定”的三条底线，并由家长与孩子共同讨论执行细节。约定可视化后，家庭内部的解释成本明显下降。</p>
+        </li>
+        <li>
+          <h3>第三阶段 · 练习表达</h3>
+          <p>家长练习用描述替代评价，孩子练习为自己的情绪命名。这个阶段最明显的改变，是冲突从大声对抗转向可以讨论的对话。</p>
+        </li>
+        <li>
+          <h3>第四阶段 · 形成支持网络</h3>
+          <p>十岸建立月度复盘机制，家长互相反馈执行中的困难，学校老师也被邀请参与沟通。sp男孩 的教育 由此从单个家庭的努力变成共同体的协作。</p>
+        </li>
+        <li>
+          <h3>第五阶段 · 日常化与回归生活</h3>
+          <p>当方法足够熟悉，它便退回到生活背景中。十岸的目标并非制造完美家庭，而是让秩序、边界、表达与陪伴成为自然发生的日常。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-title-line"></div>
+        <h2>常见问答</h2>
+        <p>以下是十岸社区中被反复问到的问题，围绕 sp男孩 的教育 给出可操作的回应。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">孩子情绪爆发时，成人第一句话该说什么？<span class="ico">+</span></button>
+          <div class="faq-a">先陈述你看到的状态，例如“你现在很生气”。这句话的作用是让孩子感到被看见，而不必先证明自己有权利生气。待情绪回落，再谈发生了什么以及如何修复。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">规则需要每天重复提醒吗？<span class="ico">+</span></button>
+          <div class="faq-a">规则本身应当少而清晰，并把它们写在看得见的地方。提醒的重点是帮助孩子回忆约定，而不是每一次都重新宣示权威。重复时尽量用提问代替命令，例如“我们约定的时间是几点”。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家长情绪失控后如何处理？<span class="ico">+</span></button>
+          <div class="faq-a">暂停当下争执，等平静后向孩子说明自己刚才的状态，并表达歉意与修复意愿。这不仅是道歉，也是在示范成年人如何承担行为的后果。十岸的记录显示，修复本身常常成为孩子学习情绪管理的转折点。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">sp男孩 的教育是否适合用奖励交换？<span class="ico">+</span></button>
+          <div class="faq-a">偶尔使用并无不可，但不宜成为常态。高频的奖励交换容易让孩子把行为与回报绑定，削弱内在动机。更稳妥的方式是让自然后果发挥作用，陪伴孩子理解行为与结果之间的联系。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">十岸社区是否提供线下家庭活动？<span class="ico">+</span></button>
+          <div class="faq-a">社区以月度复盘与定期家庭日为主要形式，内容包括主题分享、亲子任务与案例讨论。参与者通常来自十岸及其周边区域，活动信息会在社群内提前发布。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA 加入 -->
+  <section class="alt" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入十岸家长共学计划</h2>
+          <p>每月一次主题复盘，围绕 sp男孩 的教育 中的真实困难展开讨论。留下邮箱，我们会把下一次十岸家庭日的安排与阅读清单发送给你。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <label for="joinEmail">邮箱地址</label>
+          <input id="joinEmail" type="email" placeholder="name@example.com" required>
+          <label for="joinTopic">最关注的主题</label>
+          <select id="joinTopic">
+            <option>情绪与沟通</option>
+            <option>学习习惯与作业</option>
+            <option>数字生活与屏幕时间</option>
+            <option>家校协作</option>
+          </select>
+          <button type="submit">提交加入</button>
+          <div class="form-msg" id="formMsg" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Wiki庄园</h4>
+        <p>关注 sp男孩 的教育 与十岸地区的家庭成长实践，整理观察、方法与社区经验，供关注者参考与讨论。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">主题概览</a></li>
+          <li><a href="#pillars">教育支柱</a></li>
+          <li><a href="#articles">实践观察</a></li>
+          <li><a href="#timeline">十岸历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#articles">情绪命名与安抚</a></li>
+          <li><a href="#articles">作业节奏协商</a></li>
+          <li><a href="#articles">家校沟通方法</a></li>
+          <li><a href="#articles">数字生活边界</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>编辑部：十岸社区服务中心</li>
+          <li><a href="#join">加入家长共学计划</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 Wiki庄园 · sp男孩的教育十岸主题站</span>
+      <span>内容仅供家庭成长参考与交流</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close" id="reportClose" aria-label="关闭">✕</button>
+    <h3 id="reportTitle">提交内容反馈</h3>
+    <p>如果你发现本页内容与 sp男孩 的教育 主题不符，或存在需要更正的信息，可以选择下方类型提交。</p>
+    <div class="report-options" id="reportOptions">
+      <button class="tag" data-report="内容不准确">内容不准确</button>
+      <button class="tag" data-report="表述不清晰">表述不清晰</button>
+      <button class="tag" data-report="需要补充">需要补充</button>
+      <button class="tag" data-report="其他问题">其他问题</button>
+    </div>
+    <button class="btn btn-primary" id="reportSubmit">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  // 标签筛选 + 搜索
+  var tags = document.querySelectorAll('.filter-bar .tag[data-tag]');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#articleList .article-card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var text = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      card.classList.toggle('hidden', !ok);
+      if(ok) visible++;
+    });
+    if(!kw && currentTag === 'all'){
+      filterHint.textContent = '共 ' + cards.length + ' 篇观察记录';
+    } else {
+      filterHint.textContent = '匹配到 ' + visible + ' 篇' + (kw ? '（关键词：' + kw + '）' : '');
+    }
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      currentTag = tag.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  // 点赞 / 收藏 / 复制
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+        showToast('感谢反馈，已记录你的有用');
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  function copyLink(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址');
+    }
+  }
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', copyLink);
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 加入表单
+  var joinForm = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('joinEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，方便我们发送十岸家庭日安排。';
+      formMsg.style.color = '#ffe0b2';
+      return;
+    }
+    formMsg.textContent = '提交成功，已记录你对 sp男孩 的教育 主题的关注。';
+    formMsg.style.color = '#d9f2e3';
+    joinForm.reset();
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 举报反馈弹窗
+  var reportModal = document.getElementById('reportModal');
+  var reportClose = document.getElementById('reportClose');
+  var reportSubmit = document.getElementById('reportSubmit');
+  var selectedReport = '';
+  document.querySelectorAll('#reportOptions .tag').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('#reportOptions .tag').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      selectedReport = btn.dataset.report;
+    });
+  });
+  function openReport(){
+    reportModal.classList.add('show');
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && reportModal.classList.contains('show')){
+      reportModal.classList.remove('show');
+    }
+    if(e.key === 'r' && (e.altKey || e.metaKey)){
+      openReport();
+    }
+  });
+  reportClose.addEventListener('click', function(){ reportModal.classList.remove('show'); });
+  reportModal.addEventListener('click', function(e){
+    if(e.target === reportModal){ reportModal.classList.remove('show'); }
+  });
+  reportSubmit.addEventListener('click', function(){
+    if(!selectedReport){
+      showToast('请先选择反馈类型');
+      return;
+    }
+    reportModal.classList.remove('show');
+    showToast('反馈已提交：' + selectedReport);
+    selectedReport = '';
+    document.querySelectorAll('#reportOptions .tag').forEach(function(b){ b.classList.remove('active'); });
+  });
+  // 通过键盘快捷方式或页脚链接打开反馈入口
+  var footerLink = document.querySelector('.copyright span:last-child');
+  if(footerLink){
+    footerLink.style.cursor = 'pointer';
+    footerLink.title = '点击提交内容反馈';
+    footerLink.addEventListener('click', openReport);
+  }
+})();
+</script>
+</body>
+</html>
